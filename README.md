@@ -21,4 +21,5 @@ Overall, 48% of customers bought a bike.
 
 These are associations in the data, not proof of cause.
 
-![Dashboard](dashboard.png)
+![Dashboard](dashboard.png)<img width="1044" height="663" alt="image" src="https://github.com/user-attachments/assets/ec0f5d4e-3da7-436c-97e2-9ca6fdaad7b2" />
+
